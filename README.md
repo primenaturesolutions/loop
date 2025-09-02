@@ -1,0 +1,2 @@
+# loop
+global video platfrom
